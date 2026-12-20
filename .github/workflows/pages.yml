@@ -19,8 +19,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-          cache: npm
-          cache-dependency-path: smartphone-manufacturing-simulation-game (2).zip
       - uses: actions/configure-pages@v5
       - name: Prepare static version
         run: python3 prepare-for-pages.py
